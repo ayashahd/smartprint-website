@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Printer Admin</title>
+</head>
+<body>
+    <h2>Print Requests</h2>
+
+    {% for r in requests %}
+        <p>
+            <b>{{ r.name }}</b> |
+            {{ r.files }} |
+            {{ r.color }} |
+            Status: {{ r.status }}
+
+            <a href="/accept/{{ loop.index0 }}">Accept</a>
+            <a href="/reject/{{ loop.index0 }}">Reject</a>
+            <a href="/print/{{ loop.index0 }}">Print</a>
+        </p>
+    {% endfor %}
+</body>
+</html>
+ 

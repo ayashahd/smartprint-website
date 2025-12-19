@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Offline Print</title>
+</head>
+<body>
+    <h2>Send File to Print</h2>
+
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        Name: <input type="text" name="name" required><br><br>
+
+        Select Files:
+        <input type="file" name="file" multiple required><br><br>
+
+        Print Type:
+        <select name="color">
+            <option>Black & White</option>
+            <option>Color</option>
+        </select><br><br>
+
+        <button type="submit">Send Print Request</button>
+    </form>
+</body>
+</html>
